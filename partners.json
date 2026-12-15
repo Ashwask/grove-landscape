@@ -1,5 +1,5 @@
 {
- "refreshed": "2026-12-14T14:46:10Z",
+ "refreshed": "2026-12-15T19:48:19Z",
  "partners": [
   {
    "name": "Asar",
@@ -199,8 +199,8 @@
    "office_city": "Bengaluru",
    "office_state": "Karnataka",
    "office_source": "https://ethosfoundation.in/",
-   "latest_grove_update": "2026-12-10",
-   "latest_grove_url": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/116"
+   "latest_grove_update": "2026-12-15",
+   "latest_grove_url": "https://grove.rainmatter.org/t/what-s-brewing-at-ethos-foundation/4289/117"
   },
   {
    "name": "Kalpavriksh",
@@ -708,17 +708,21 @@
     "Gujarat",
     "Jammu and Kashmir",
     "Jharkhand",
+    "Karnataka",
+    "Ladakh",
     "Madhya Pradesh",
+    "Maharashtra",
     "Odisha",
     "Rajasthan",
     "Tamil Nadu",
+    "Uttar Pradesh",
     "West Bengal"
    ],
    "office_city": "New Delhi",
    "office_state": "Delhi",
    "office_source": "https://commutiny.in/",
-   "latest_grove_update": "2026-11-11",
-   "latest_grove_url": "https://grove.rainmatter.org/t/climate-chakraview-festival-2026-bringing-climate-closer-to-everyday-life/5359/1"
+   "latest_grove_update": "2026-12-15",
+   "latest_grove_url": "https://grove.rainmatter.org/t/changeloomer-feature-a-steel-tiffin-and-a-full-house-how-changelooms-helped-yogi-make-climate-action-an-everyday-habit/5487/1"
   },
   {
    "name": "Council on Energy, Environment and Water (CEEW)",
