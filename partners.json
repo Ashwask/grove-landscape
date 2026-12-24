@@ -1,5 +1,5 @@
 {
- "refreshed": "2026-12-23T06:26:17Z",
+ "refreshed": "2026-12-24T06:36:49Z",
  "partners": [
   {
    "name": "Asar",
@@ -280,6 +280,7 @@
     "Jharkhand",
     "Karnataka",
     "Kerala",
+    "Madhya Pradesh",
     "Nagaland",
     "Odisha",
     "Tamil Nadu",
@@ -289,8 +290,8 @@
    "office_city": "Mumbai",
    "office_state": "Maharashtra",
    "office_source": "https://www.praja.org/contact_us",
-   "latest_grove_update": "2026-11-24",
-   "latest_grove_url": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/15"
+   "latest_grove_update": "2026-12-23",
+   "latest_grove_url": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/16"
   },
   {
    "name": "Saath Charitable Trust",
@@ -1758,13 +1759,14 @@
    "states_declared": [],
    "states_named_in_grove_updates": [
     "Assam",
-    "Ladakh"
+    "Ladakh",
+    "Nagaland"
    ],
    "office_city": "Dehradun",
    "office_state": "Uttarakhand",
    "office_source": "https://wastewarriors.org/get-involved/",
-   "latest_grove_update": "2026-07-02",
-   "latest_grove_url": "https://grove.rainmatter.org/t/waste-warriors-building-knowledge-growing-an-ecosystem-scaling-solutions-apr-25-to-mar-26/5035/1"
+   "latest_grove_update": "2026-12-23",
+   "latest_grove_url": "https://grove.rainmatter.org/t/waste-warriors-apr-sep-2026/5526/1"
   },
   {
    "name": "Wild Shaale @ Centre for Wildlife Studies",
